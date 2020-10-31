@@ -6,4 +6,5 @@ We're making an online book store, which consists of an API, a website, and a mo
 ## Contents
 [[Функциональные требования]]  
 [[Диаграмма файлов приложения]]  
-[[Дополнительная спецификация]]
+[[Дополнительная спецификация]]  
+[[Схема базы данных]]
